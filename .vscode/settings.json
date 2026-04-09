@@ -1,0 +1,14 @@
+{
+  "editor.tokenColorCustomizations": {
+    "comments": "#08f9f9",
+    "textMateRules": [
+      {
+        "scope": "comment",
+        "settings": {
+          "foreground": "#0afdfd",
+          "fontStyle": "italic"
+        }
+      }
+    ]
+  }
+}

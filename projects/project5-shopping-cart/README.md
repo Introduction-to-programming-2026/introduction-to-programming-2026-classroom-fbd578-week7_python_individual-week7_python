@@ -49,7 +49,7 @@ Thank you!
 
 ```python
 # Project 5 — Mini Shopping Cart
-# Author: your name here
+# Author: your name here    
 
 menu = {
     1: ("Apple",  0.50),
